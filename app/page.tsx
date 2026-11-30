@@ -63,7 +63,7 @@ export default function DashboardPage() {
           <div className="mt-4 flex flex-wrap gap-4 text-sm text-gray-500">
             <span>Formal update: 2026-Q3</span>
             <span>·</span>
-            <span>Weekly signals: 2 – 8 Nov 2026</span>
+            <span>Weekly signals: 23 – 29 Nov 2026</span>
           </div>
         </div>
       </div>
@@ -105,7 +105,7 @@ export default function DashboardPage() {
           </div>
         </div>
         <p className="mt-3 text-sm text-gray-600">
-          1 Positive (Bank of England), 2 Negative (NHS, Prisons & Probation). Remaining 18 Neutral.
+          5 Negative (Police, NHS, Prisons & Probation, Utility Regulators, Welfare/DWP). Remaining 16 Neutral.
         </p>
       </div>
 
