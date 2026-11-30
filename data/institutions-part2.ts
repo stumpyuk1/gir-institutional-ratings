@@ -12,8 +12,8 @@ export const part2: Institution[] = [
     baseline2000: "A",
     trajectory: "Deteriorating",
     weeklySignal: "Negative",
-    signalWeek: "9 – 15 Nov 2026",
-    signalDriver: "Ongoing coverage of improper staff access to Southport and Nottingham victims’ medical records, with families and the ICO highlighting privacy failures.",
+    signalWeek: "23 – 29 Nov 2026",
+    signalDriver: "NHS Grampian scandal continued with health watchdog reviewing death certificates after leaked report of 19 avoidable deaths; ombudsman launched investigation into repeated duty-of-candour failures.",
     summary: "The NHS retains strong symbolic attachment as a national institution, but satisfaction with access and waiting times has been low for years. Financial and workforce pressures remain intense.",
     trajectoryNotes: [
       "Public attachment to founding principles remains high.",
@@ -47,8 +47,8 @@ export const part2: Institution[] = [
     baseline2000: "AA–",
     trajectory: "Deteriorating",
     weeklySignal: "Neutral",
-    signalWeek: "9 – 15 Nov 2026",
-    signalDriver: "Quiet week; local strike suspensions and financial pressures but no dominant new legitimacy story.",
+    signalWeek: "23 – 29 Nov 2026",
+    signalDriver: "Quiet week with no dominant new legitimacy or value-for-money stories.",
     summary: "UK universities retain strong global research standing and soft-power value. Domestic legitimacy is under pressure from student debt, industrial action and perceived value-for-money questions.",
     trajectoryNotes: [
       "Research intensity and global rankings remain a comparative strength.",
@@ -82,8 +82,8 @@ export const part2: Institution[] = [
     baseline2000: "AA–",
     trajectory: "Deteriorating",
     weeklySignal: "Neutral",
-    signalWeek: "9 – 15 Nov 2026",
-    signalDriver: "Ongoing funding and cuts discussions but no dominant new impartiality crisis this week.",
+    signalWeek: "23 – 29 Nov 2026",
+    signalDriver: "Ongoing Huw Edwards investigation coverage but no dominant new impartiality or funding crisis this week.",
     summary: "The BBC remains a major soft-power and cultural institution with high reach. Trust in its impartiality has declined and the licence-fee settlement remains politically contested.",
     trajectoryNotes: [
       "Reach and soft-power contribution remain substantial.",
@@ -117,8 +117,8 @@ export const part2: Institution[] = [
     baseline2000: "AAA",
     trajectory: "Deteriorating",
     weeklySignal: "Neutral",
-    signalWeek: "9 – 15 Nov 2026",
-    signalDriver: "Follow-up to prior week’s rate rise; no new credibility shock.",
+    signalWeek: "23 – 29 Nov 2026",
+    signalDriver: "Announcement that nearly half of MPC members will leave in 2027; no new policy or credibility shock.",
     summary: "Operational independence and technical credibility remain high. The inflation episode of 2021–23 and subsequent policy response dented the near-perfect pre-crisis reputation, but the institution retains strong comparative standing.",
     trajectoryNotes: [
       "Independence framework introduced in 1997 remains the cornerstone.",
@@ -152,8 +152,8 @@ export const part2: Institution[] = [
     baseline2000: "AA",
     trajectory: "Deteriorating",
     weeklySignal: "Neutral",
-    signalWeek: "9 – 15 Nov 2026",
-    signalDriver: "Quiet week; no major new institutional-credibility story specific to Treasury.",
+    signalWeek: "23 – 29 Nov 2026",
+    signalDriver: "Quiet week; energy bill support and price-cap rise discussed but no major new institutional-credibility story specific to Treasury.",
     summary: "Treasury retains core fiscal and economic coordination functions. Credibility has been tested by successive fiscal events and the 2022 mini-budget episode; medium-term fiscal framework remains a work in progress.",
     trajectoryNotes: [
       "Fiscal rules and OBR framework provide institutional anchors.",
@@ -187,7 +187,7 @@ export const part2: Institution[] = [
     baseline2000: "A–",
     trajectory: "Deteriorating",
     weeklySignal: "Neutral",
-    signalWeek: "9 – 15 Nov 2026",
+    signalWeek: "23 – 29 Nov 2026",
     signalDriver: "No single dominant section 114 or service-collapse story.",
     summary: "Local government delivers a wide range of essential services under sustained funding pressure. Multiple section 114 notices and service reductions have become more frequent; the overall system is under clear strain.",
     trajectoryNotes: [
