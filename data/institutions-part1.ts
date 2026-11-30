@@ -44,8 +44,8 @@ export const part1: Institution[] = [
     baseline2000: "AA",
     trajectory: "Deteriorating",
     weeklySignal: "Neutral",
-    signalWeek: "9 – 15 Nov 2026",
-    signalDriver: "Quiet week; residual positive coverage from Remembrance Sunday but no material new legitimacy stories.",
+    signalWeek: "23 – 29 Nov 2026",
+    signalDriver: "Quiet week; residual positive coverage of Prince Harry’s private meeting with the King at Balmoral, no material new legitimacy stories.",
     summary: "Public support for remaining a monarchy has fallen to a 33-year low, driven by a sharp generational split. Soft power and ceremonial roles remain strong, but the long-term legitimacy base has narrowed.",
     trajectoryNotes: [
       "Support among 18–34s has roughly halved since the early 2010s.",
@@ -79,8 +79,8 @@ export const part1: Institution[] = [
     baseline2000: "A",
     trajectory: "Deteriorating",
     weeklySignal: "Neutral",
-    signalWeek: "9 – 15 Nov 2026",
-    signalDriver: "No single institutional trust shock specific to Parliament.",
+    signalWeek: "23 – 29 Nov 2026",
+    signalDriver: "No single institutional trust shock specific to Parliament; ongoing political manoeuvring on Mandelson peerage and energy policy.",
     summary: "Trust in government and the system of governing are at or near historic lows. The legislature remains operationally functional, but domestic legitimacy is clearly impaired.",
     trajectoryNotes: [
       "Diffuse support for the political system has eroded over 25 years.",
@@ -114,7 +114,7 @@ export const part1: Institution[] = [
     baseline2000: "AA–",
     trajectory: "Deteriorating",
     weeklySignal: "Neutral",
-    signalWeek: "9 – 15 Nov 2026",
+    signalWeek: "23 – 29 Nov 2026",
     signalDriver: "No significant new coverage of capability, impartiality or delivery.",
     summary: "Still more trusted than politicians, but perceptions of bureaucracy and mixed delivery performance have grown. Professional core and impartiality norms hold under sustained pressure.",
     trajectoryNotes: [
@@ -149,7 +149,7 @@ export const part1: Institution[] = [
     baseline2000: "AA–",
     trajectory: "Deteriorating",
     weeklySignal: "Neutral",
-    signalWeek: "9 – 15 Nov 2026",
+    signalWeek: "23 – 29 Nov 2026",
     signalDriver: "Quiet week; ongoing backlog discussions but no dominant new confidence shock.",
     summary: "Formal independence remains robust and international rankings relatively high, but public confidence and operational pressures (backlogs, resources) have deteriorated.",
     trajectoryNotes: [
@@ -184,8 +184,8 @@ export const part1: Institution[] = [
     baseline2000: "AA",
     trajectory: "Stable",
     weeklySignal: "Neutral",
-    signalWeek: "9 – 15 Nov 2026",
-    signalDriver: "Quiet week; residual positive reflection from Remembrance service.",
+    signalWeek: "23 – 29 Nov 2026",
+    signalDriver: "Quiet week; residual discussion of submarine availability but no material operational or legitimacy shock.",
     summary: "Public trust remains high relative to almost every other UK institution. Operational professionalism and alliance contribution continue, while personnel and equipment pressures persist.",
     trajectoryNotes: [
       "Consistently one of the highest-trust UK institutions.",
@@ -219,8 +219,8 @@ export const part1: Institution[] = [
     baseline2000: "A+",
     trajectory: "Deteriorating",
     weeklySignal: "Negative",
-    signalWeek: "9 – 15 Nov 2026",
-    signalDriver: "Met officer dismissed for curiosity-driven access to Wayne Couzens’ files linked to the Sarah Everard case, adding to misconduct concerns.",
+    signalWeek: "23 – 29 Nov 2026",
+    signalDriver: "Fairfield Review confirmed Met Police remains institutionally racist, misogynistic and homophobic three years after Casey, with further scandals judged highly likely.",
     summary: "Public confidence remains under sustained pressure from high-profile misconduct cases, operational performance concerns and perceptions of differential treatment. Core capability and most officers continue to deliver, but the legitimacy cushion has thinned markedly over two decades.",
     trajectoryNotes: [
       "Multiple high-profile misconduct and culture stories have compounded.",
