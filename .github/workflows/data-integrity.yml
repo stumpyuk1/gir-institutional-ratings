@@ -1,0 +1,55 @@
+name: Data integrity check
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  integrity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check critical files for PLACEHOLDER and minimum size
+        run: |
+          set -euo pipefail
+
+          # Files that must never be overwritten with PLACEHOLDER or truncated
+          declare -A MIN_BYTES=(
+            ["app/page.tsx"]=5000
+            ["data/institutions-part1.ts"]=12000
+            ["data/institutions-part2.ts"]=10000
+            ["data/institutions-part3.ts"]=10000
+            ["data/institutions-extra.ts"]=7000
+          )
+
+          failed=0
+
+          for file in "${!MIN_BYTES[@]}"; do
+            min=${MIN_BYTES[$file]}
+            if [[ ! -f "$file" ]]; then
+              echo "::error::Missing required file: $file"
+              failed=1
+              continue
+            fi
+
+            size=$(wc -c < "$file" | tr -d ' ')
+            if (( size < min )); then
+              echo "::error file=$file::File too small ($size bytes < $min). Likely truncated."
+              failed=1
+            fi
+
+            if grep -q 'PLACEHOLDER' "$file"; then
+              echo "::error file=$file::File contains PLACEHOLDER. Refusing to allow build."
+              failed=1
+            fi
+          done
+
+          if (( failed != 0 )); then
+            echo "Data integrity check failed."
+            exit 1
+          fi
+
+          echo "All critical files passed integrity checks."
