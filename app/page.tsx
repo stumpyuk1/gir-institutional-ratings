@@ -63,7 +63,7 @@ export default function DashboardPage() {
           <div className="mt-4 flex flex-wrap gap-4 text-sm text-gray-500">
             <span>Formal update: 2026-Q3</span>
             <span>·</span>
-            <span>Weekly signals: 30 Nov – 6 Dec 2026</span>
+            <span>Weekly signals: 14 – 20 Dec 2026</span>
           </div>
         </div>
       </div>
@@ -105,7 +105,7 @@ export default function DashboardPage() {
           </div>
         </div>
         <p className="mt-3 text-sm text-gray-600">
-          Signals carried forward from prior week pending review: 5 Negative (Police, NHS, Prisons & Probation, Utility Regulators, Welfare/DWP). Remaining 16 Neutral.
+          5 Negative (Monarchy, Civil Service, NHS, BBC, Welfare/DWP). Remaining 16 Neutral.
         </p>
       </div>
 
