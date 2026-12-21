@@ -12,8 +12,8 @@ export const part3: Institution[] = [
     baseline2000: "A",
     trajectory: "Deteriorating",
     weeklySignal: "Neutral",
-    signalWeek: "30 Nov – 6 Dec 2026",
-    signalDriver: "No material new coverage of institutional standing or attendance this week.",
+    signalWeek: "14 – 20 Dec 2026",
+    signalDriver: "No material new coverage of institutional standing or attendance.",
     summary: "The Church of England remains the established church with residual soft-power and civic roles. Attendance, membership and cultural authority have declined substantially since 2000; safeguarding failures have damaged trust.",
     trajectoryNotes: [
       "Weekly attendance and membership have fallen sharply over 25 years.",
@@ -46,9 +46,9 @@ export const part3: Institution[] = [
     formalDate: "2026-Q3",
     baseline2000: "BBB+",
     trajectory: "Deteriorating",
-    weeklySignal: "Negative",
-    signalWeek: "30 Nov – 6 Dec 2026",
-    signalDriver: "Ongoing overcrowding and staffing pressures continue to feature in coverage; no new dominant disorder story this week.",
+    weeklySignal: "Neutral",
+    signalWeek: "14 – 20 Dec 2026",
+    signalDriver: "Ongoing overcrowding and staffing pressures continued but no new dominant disorder story.",
     summary: "The prison and probation system operates under chronic overcrowding, staffing shortages and high reoffending rates. Safety and rehabilitation performance have deteriorated relative to the early 2000s baseline.",
     trajectoryNotes: [
       "Prison population and density pressures have intensified.",
@@ -82,8 +82,8 @@ export const part3: Institution[] = [
     baseline2000: "A",
     trajectory: "Deteriorating",
     weeklySignal: "Neutral",
-    signalWeek: "30 Nov – 6 Dec 2026",
-    signalDriver: "Quiet week; no major new attainment or industrial-action story.",
+    signalWeek: "14 – 20 Dec 2026",
+    signalDriver: "Ofsted inspection debate continued but no major new attainment or industrial-action shock.",
     summary: "The state school system continues to deliver universal provision. Attainment gaps, teacher recruitment/retention and post-pandemic recovery pressures have eroded the overall profile from the early-2000s baseline.",
     trajectoryNotes: [
       "International comparative attainment (PISA etc.) has been mixed to soft.",
@@ -117,8 +117,8 @@ export const part3: Institution[] = [
     baseline2000: "A",
     trajectory: "Stable",
     weeklySignal: "Neutral",
-    signalWeek: "30 Nov – 6 Dec 2026",
-    signalDriver: "No major new tax-administration or customer-service story this week.",
+    signalWeek: "14 – 20 Dec 2026",
+    signalDriver: "Involved in civil service strike but no major new tax-administration or customer-service story.",
     summary: "HMRC collects the bulk of UK tax revenue with improving digital channels. Customer service performance and complexity of the tax code remain persistent criticisms; compliance yield is a relative strength.",
     trajectoryNotes: [
       "Digital transformation (Making Tax Digital etc.) has progressed.",
@@ -152,7 +152,7 @@ export const part3: Institution[] = [
     baseline2000: "A",
     trajectory: "Deteriorating",
     weeklySignal: "Neutral",
-    signalWeek: "30 Nov – 6 Dec 2026",
+    signalWeek: "14 – 20 Dec 2026",
     signalDriver: "Quiet week; no major new disclosure or charging-decision controversy.",
     summary: "The Crown Prosecution Service and related prosecutorial functions operate under caseload and disclosure pressures. Public confidence has been affected by high-profile failures and backlogs in the wider criminal justice system.",
     trajectoryNotes: [
@@ -187,7 +187,7 @@ export const part3: Institution[] = [
     baseline2000: "A+",
     trajectory: "Deteriorating",
     weeklySignal: "Neutral",
-    signalWeek: "30 Nov – 6 Dec 2026",
+    signalWeek: "14 – 20 Dec 2026",
     signalDriver: "Quiet week; no new dominant trust or operational story.",
     summary: "External public trust remains among the highest of any UK public service, and emergency response is still broadly effective. Lengthening response times, on-call recruitment/retention pressure, post-Grenfell building-safety demands, and HMICFRS findings on culture and misconduct have eroded the overall profile from a clear A+ baseline.",
     trajectoryNotes: [
