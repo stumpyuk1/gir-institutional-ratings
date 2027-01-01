@@ -61,7 +61,7 @@ export default function DashboardPage() {
             signals are provisional indicators of short-term pressure on Public Trust.
           </p>
           <div className="mt-4 flex flex-wrap gap-4 text-sm text-gray-500">
-            <span>Formal update: 2026-Q3</span>
+            <span>Formal update: 2027-Q1</span>
             <span>·</span>
             <span>Weekly signals: 14 – 20 Dec 2026</span>
           </div>
