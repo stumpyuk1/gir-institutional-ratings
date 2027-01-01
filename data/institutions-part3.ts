@@ -42,7 +42,7 @@ export const part3: Institution[] = [
     id: "14",
     name: "Prisons & Probation",
     slug: "prisons-probation",
-    formalRating: "BB+",
+    formalRating: "BB",
     formalOutlook: "Negative",
     formalDate: "2027-Q1",
     baseline2000: "BBB+",
